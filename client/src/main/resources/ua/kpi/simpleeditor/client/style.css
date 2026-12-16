@@ -1,0 +1,186 @@
+.root {
+    -fx-base: #eee8df;
+    -fx-background: #f7f3ed;
+    -fx-control-inner-background: #fffdf9;
+    -fx-accent: #b49b80;
+    -fx-focus-color: #b49b80;
+    -fx-faint-focus-color: transparent;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+.label {
+    -fx-text-fill: #665443;
+}
+
+
+.menu-bar {
+    -fx-background-color: #eee8df;
+    -fx-padding: 4 8;
+}
+
+.menu-bar .menu .label {
+    -fx-text-fill: #665443;
+}
+
+.menu:hover,
+.menu:showing {
+    -fx-background-color: #e8dccd;
+}
+
+.context-menu {
+    -fx-background-color: #fffdf9;
+    -fx-border-color: #d9cbbc;
+}
+
+.menu-item .label {
+    -fx-text-fill: #665443;
+}
+
+.menu-item:focused {
+    -fx-background-color: #e8dccd;
+}
+
+.button,
+.toggle-button {
+    -fx-background-color: #fffdf9;
+    -fx-text-fill: #665443;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #d9cbbc;
+    -fx-padding: 6 10;
+    -fx-cursor: hand;
+}
+
+.button:hover,
+.toggle-button:hover {
+    -fx-background-color: #eee5d9;
+}
+
+.button:pressed,
+.toggle-button:pressed,
+.toggle-button:selected {
+    -fx-background-color: #e2d3c0;
+    -fx-border-color: #b49b80;
+}
+
+.button:disabled,
+.toggle-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.button.accent {
+    -fx-background-color: #b49b80;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #b49b80;
+}
+
+.button.accent:hover {
+    -fx-background-color: #9e856b;
+}
+
+
+.side-panel {
+    -fx-background-color: #fffdf9;
+    -fx-border-color: transparent transparent transparent #d9cbbc;
+}
+
+.panel-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #665443;
+}
+
+
+.tree-view {
+    -fx-background-color: #faf7f2;
+    -fx-border-color: #d9cbbc;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.tree-cell {
+    -fx-background-color: #faf7f2;
+    -fx-text-fill: #665443;
+    -fx-padding: 5;
+}
+
+.tree-cell:filled:hover {
+    -fx-background-color: #f0e8dd;
+}
+
+.tree-cell:filled:selected {
+    -fx-background-color: #e8dccd;
+    -fx-text-fill: #665443;
+}
+
+
+.check-box .box {
+    -fx-background-color: #fffdf9;
+    -fx-border-color: #cdbda9;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #b49b80;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+
+.text-field {
+    -fx-background-color: #fffdf9;
+    -fx-text-fill: #665443;
+    -fx-border-color: #d9cbbc;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.text-field:focused {
+    -fx-border-color: #b49b80;
+}
+
+.text-field:disabled {
+    -fx-opacity: 0.45;
+}
+
+
+.dialog-pane {
+    -fx-background-color: #fffdf9;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #eee8df;
+}
+
+.separator .line {
+    -fx-border-color: #d9cbbc;
+    -fx-border-width: 1 0 0 0;
+}
+
+
+.scroll-bar {
+    -fx-background-color: #f7f3ed;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #d9cbbc;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #b49b80;
+}
+
+
+.status-bar {
+    -fx-background-color: #eee8df;
+}
+
+.status-bar .label {
+    -fx-text-fill: #857361;
+    -fx-font-size: 12px;
+}
